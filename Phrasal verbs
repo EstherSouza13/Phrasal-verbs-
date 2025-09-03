@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Phrasal Verbs – Guia Completo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background: #f9fafb;
+      color: #1f2937;
+    }
+    h1 {
+      color: #1f4e79;
+    }
+    h2 {
+      color: #0b5394;
+      margin-top: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 15px;
+      margin: 15px 0;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px;
+    }
+    th {
+      background: #0b5394;
+      color: white;
+    }
+    ul {
+      margin: 8px 0;
+      padding-left: 20px;
+    }
+    .tip {
+      background: #eef6fc;
+      border-left: 6px solid #1f4e79;
+    }
+  </style>
+</head>
+<body>
+  <h1>🔹 Phrasal Verbs: Guia Completo</h1>
+  <p>Combinações de <b>verbo + partícula</b> que ganham significados novos, muitas vezes diferentes do verbo original.</p>
+
+  <div class="card">
+    <h2>O que são?</h2>
+    <table>
+      <thead>
+        <tr><th>Phrasal Verb</th><th>Significado</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>turn on</td><td>ligar</td></tr>
+        <tr><td>turn off</td><td>desligar</td></tr>
+        <tr><td>turn up</td><td>aparecer / aumentar</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>1) Pela estrutura</h2>
+    <ul>
+      <li><b>Intransitive</b>: não precisam de objeto → <i>The plane took off.</i></li>
+      <li><b>Transitive separable</b>: objeto pode vir no meio ou depois → <i>She turned off the light / She turned the light off.</i></li>
+      <li><b>Transitive inseparable</b>: objeto só depois → <i>He looks after his sister.</i></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>2) Pelo significado</h2>
+    <ul>
+      <li><b>Literal</b>: sentido claro e direto → sit down (sentar-se), stand up (levantar-se)</li>
+      <li><b>Idiomatic</b>: sentido muda completamente → give up (desistir), run into (encontrar por acaso)</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>3) Pela função semântica da partícula</h2>
+    <table>
+      <thead>
+        <tr><th>Partícula</th><th>Ideia típica</th><th>Exemplos</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Up</td><td>completude / intensidade</td><td>eat up, finish up, cheer up</td></tr>
+        <tr><td>Out</td><td>exclusão / esgotamento</td><td>run out, cross out, burn out</td></tr>
+        <tr><td>Off</td><td>separação / interrupção</td><td>cut off, take off</td></tr>
+        <tr><td>On</td><td>continuidade / ativação</td><td>carry on, put on, turn on</td></tr>
+        <tr><td>Down</td><td>redução / parada</td><td>slow down, break down</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>4) Pela ambiguidade lexical (Machonis, 2008)</h2>
+    <ul>
+      <li><b>pick up</b> → atender telefone, buscar alguém, aprender, melhorar, acelerar</li>
+      <li><b>crack up</b> → rir muito, bater o carro, desabar emocionalmente</li>
+    </ul>
+  </div>
+
+  <div class="card tip">
+    <h2>🔹 Dicas para aprender e ensinar</h2>
+    <ul>
+      <li>Agrupar por temas (viagem, escola, trabalho).</li>
+      <li>Prestar atenção à partícula para prever o sentido.</li>
+      <li>Aprender em frases prontas (chunks), não isoladamente.</li>
+      <li>Identificar quando um phrasal verb é ambíguo e usar o contexto para decidir o significado.</li>
+    </ul>
+  </div>
+
+</body>
+</html>
